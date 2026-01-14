@@ -1,0 +1,51 @@
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(test, None, None)[0m
+[0m[[0m[0mdebug[0m] [0m[0mEvaluating tasks: Test / test[0m
+[0m[[0m[0mdebug[0m] [0m[0mRunning task... Cancel: Signal, check cycles: false, forcegc: true[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mPrefixMatcherServiceSpec:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mPrefixMatcherService[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should find longest matching prefix[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should support case normalization[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should reload prefixes at runtime[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mPrefixSourceSpec:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mInMemoryPrefixSource[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should load provided lines[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle empty list[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should preserve order[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mFilePrefixSource[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should load prefixes from file[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle empty file[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should trim lines and filter empty ones[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should use specified charset[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should throw exception for non-existent file[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mPerformanceSpec:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTrie[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle large dataset[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTrieSpec:[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTrie.build[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should build a trie from empty list[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should build a trie from single prefix[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should build a trie from multiple prefixes[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle duplicate prefixes gracefully[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle prefixes with special characters[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle unicode characters[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle very long prefixes[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTrie.longestPrefix[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should return None for empty string input[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should return None for null input[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should find the longest prefix among nested prefixes[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle partial matches correctly[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle case sensitivity[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle whitespace in prefixes[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle numeric prefixes[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should handle mixed alphanumeric prefixes[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mTrie[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should always find exact prefix matches[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32m- should never find matches for completely different strings[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mRun completed in 127 milliseconds.[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTotal number of tests run: 29[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mSuites: completed 4, aborted 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[36mTests: succeeded 29, failed 0, canceled 0, ignored 0, pending 0[0m[0m
+[0m[[0m[0minfo[0m] [0m[0m[32mAll tests passed.[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mForcing garbage collection...[0m
+[0m[[0m[32msuccess[0m] [0m[0mTotal time: 0 s, completed 16-Oct-2025, 4:29:40 pm[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(idea-shell, None, None)[0m
